@@ -8,7 +8,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Word.Document>
 <meta name=Generator content="Microsoft Word 14">
 <meta name=Originator content="Microsoft Word 14">
-<link rel=Fileff-List
+<link rel=File-List
 href="file:///C:\Users\Lenovo\AppData\Local\Temp\msohtmlclip1\01\clip_filelist.xml">
 <!--[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
@@ -478,4 +478,3 @@ tc4 | Error message about too short login | Make sure, that error    message app
 </body>
 
 </html>
-
